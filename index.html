@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="RocketMind: A rigorous reinforcement learning research dashboard investigating reward shaping, policy stability, and agent behavior in Gymnasium LunarLander-v3." />
+    <meta name="author" content="RocketMind Research Team" />
+    <title>RocketMind — Reinforcement Learning Research Platform</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%2338bdf8' d='M34 7c10 2 17 10 18 20l-8 8-7-7-9 9-8-8 9-9-7-7 12-6Z'/%3E%3Cpath fill='%23a78bfa' d='m19 39-9 2 2-9 7 7Zm28-16 7-1-1 7-6-6Z'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+    <div class="app-shell">
+      <header class="site-header" role="banner">
+        <a class="brand" href="#overview" aria-label="RocketMind research platform home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong>RocketMind</strong>
+            <small>RL Research Platform</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="#overview" data-route="overview">Overview</a>
+          <a href="#replay" data-route="replay">Flight Replay</a>
+          <a href="#experiments" data-route="experiments">Experiments</a>
+          <a href="#analysis" data-route="analysis">Statistical Analysis</a>
+          <a href="#behavior" data-route="behavior">Behavior</a>
+          <a href="#methodology" data-route="methodology">Methodology</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle visual theme" title="Toggle dark/light theme">
+            <!-- Icon injected by JS -->
+          </button>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1" role="main"></main>
+
+      <footer class="site-footer" role="contentinfo">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="brand-mark small" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+            </span>
+            <strong>RocketMind Research</strong>
+          </div>
+          <p class="footer-summary">
+            Evidence-led investigation of reward shaping and agent behavior in Gymnasium <code>LunarLander-v3</code>.
+          </p>
+        </div>
+
+        <div class="footer-right">
+          <ul class="footer-links" role="list">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#replay">Flight Replay</a></li>
+            <li><a href="#experiments">Experiments</a></li>
+            <li><a href="#analysis">Statistical Analysis</a></li>
+            <li><a href="#behavior">Trajectory Audit</a></li>
+            <li><a href="#methodology">Reproducibility & Methodology →</a></li>
+          </ul>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
